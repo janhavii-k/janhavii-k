@@ -1,5 +1,4 @@
 
-<!-- ========== HERO SECTION ========== -->
 
 <div align="center">
 
@@ -20,9 +19,7 @@
 
 </div>
 
----
 
-<!-- ========== ABOUT ME ========== -->
 
 ## 👩🏻‍💻 About Me
 
@@ -165,7 +162,7 @@ I'm always open to connecting with developers, learning from others, and explori
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="https://linkedin.com/in/janhavi-kule">
+<a href="https://linkedin.com/in/janhavi-kule-7b5185308">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
